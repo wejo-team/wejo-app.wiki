@@ -5,7 +5,7 @@
 - [구조와 초기 실행 기반](https://github.com/wejo-team/wejo-app/wiki/development-architecture)
 - [백엔드·비동기 DB 규칙](https://github.com/wejo-team/wejo-app/wiki/development-backend)
 - [작성·Git 컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)
-- [문서 관리와 Wiki 게시](https://github.com/wejo-team/wejo-app/wiki/development-documentation)
+- [문서 관리와 게시](https://github.com/wejo-team/wejo-app/wiki/development-documentation)
 - [프론트엔드 규칙](https://github.com/wejo-team/wejo-app/wiki/development-frontend)
 - [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development)
 - [테스트·CI 기준](https://github.com/wejo-team/wejo-app/wiki/development-testing)

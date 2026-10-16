@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/de8db607e1b260da2c6de27e9e2325a45ea2fc82/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 개발 가이드
@@ -26,7 +26,7 @@
 | [frontend.md](https://github.com/wejo-team/wejo-app/wiki/development-frontend) | 모바일 UI, API 호출, 캐시, 폼·상태 관리 |
 | [backend.md](https://github.com/wejo-team/wejo-app/wiki/development-backend) | 비동기 DB, 트랜잭션, API·설정·마이그레이션 |
 | [testing.md](https://github.com/wejo-team/wejo-app/wiki/development-testing) | 테스트 범위, CI 단계, 완료 기준 |
-| [documentation.md](https://github.com/wejo-team/wejo-app/wiki/development-documentation) | 문서·인덱스·Wiki 게시를 변경할 때 |
+| [documentation.md](https://github.com/wejo-team/wejo-app/wiki/development-documentation) | 문서·인덱스·VitePress 사이트·Wiki 게시를 변경할 때 |
 
 ## 현재 결정
 
@@ -35,6 +35,7 @@
 - 프론트: React + TypeScript + Vite + React Router, Tailwind + shadcn/ui, TanStack Query + fetch, React Hook Form + Zod. 패키지 관리자는 npm입니다.
 - 백엔드: FastAPI + uv + Pydantic + SQLAlchemy 2 비동기 API + asyncpg + PostgreSQL + Alembic입니다. 앞서 검토했던 동기 DB 접근안은 이 결정으로 대체합니다.
 - CI: GitHub Actions. 프론트는 ESLint·Prettier·TypeScript, 백엔드는 Ruff·mypy를 사용합니다.
+- 문서: `docs/`를 원본으로 VitePress + GitHub Pages에서 읽고, 기존 GitHub Wiki에도 같은 내용을 게시합니다. 명세·계획·구현의 사람 검토 절차는 그대로 유지합니다.
 - 처음에는 한국어 개발 문서와 영어 코드 식별자를 사용합니다.
 
 ## 아직 결정하지 않은 것

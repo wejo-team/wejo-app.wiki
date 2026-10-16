@@ -1,9 +1,9 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/development/testing.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/testing.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/de8db607e1b260da2c6de27e9e2325a45ea2fc82/docs/development/testing.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/testing.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 테스트·CI 기준
 
-문서 링크·Wiki 변환 검사는 `docs-wiki.yml`, 프론트·백엔드 검사는 `ci.yml`에서 실행합니다. 현재 실행 기반에 대한 검사가 있으며 도메인 기능과 E2E 검사는 기능이 생길 때 추가합니다. 실행 명령은 [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development)에서 확인합니다.
+문서 링크·Wiki 변환·VitePress 빌드·생성 HTML의 링크와 자산 검사는 `docs-wiki.yml`의 `Validate docs`, 프론트·백엔드 검사는 `ci.yml`에서 실행합니다. 현재 실행 기반에 대한 검사가 있으며 도메인 기능과 E2E 검사는 기능이 생길 때 추가합니다. 앱 실행 명령은 [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development), 문서 명령은 [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation)에서 확인합니다.
 
 ## 의미 있는 테스트
 

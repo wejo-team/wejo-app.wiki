@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/development/architecture.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/architecture.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/de8db607e1b260da2c6de27e9e2325a45ea2fc82/docs/development/architecture.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/architecture.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 구조와 초기 실행 기반
@@ -37,8 +37,11 @@ backend/
   pyproject.toml
   uv.lock
 docs/                    # 작업별 인덱스·명세·개발 및 에이전트 가이드
-scripts/                 # 문서 검증·Wiki 게시 변환
-.github/workflows/        # 앱 CI와 문서·Wiki workflow
+  .vitepress/            # 문서 사이트 설정·테마
+scripts/                 # 문서·사이트 검증·Wiki 게시 변환
+.github/workflows/        # 앱 CI와 문서·Pages·Wiki workflow
+package.json             # VitePress 문서 도구 전용
+package-lock.json
 compose.yaml             # 개발용 PostgreSQL
 ```
 
