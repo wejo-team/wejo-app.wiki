@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/docs/development/documentation.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/documentation.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/development/documentation.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/documentation.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 문서 관리와 게시
