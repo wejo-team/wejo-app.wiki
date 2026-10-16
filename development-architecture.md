@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/60476f0edb3c6309787fc421cd206403d2ed22e8/docs/development/architecture.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/architecture.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/51f33ba727a584138ea584b5396c0d08540c24cf/docs/development/architecture.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/architecture.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 구조와 초기 실행 기반
