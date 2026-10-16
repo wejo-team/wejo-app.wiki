@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 에이전트 작업 안내
@@ -21,7 +21,7 @@
 | 백엔드 구현 | [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions), [테스트·CI](https://github.com/wejo-team/wejo-app/wiki/development-testing)의 해당 절 |
 | API 요청·응답·오류 변경 | [프론트엔드](https://github.com/wejo-team/wejo-app/wiki/development-frontend)의 API 절과 [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend)의 API·schema 절, 해당 계약을 정의한 실제 코드와 관련 테스트 |
 | 문서 수정만 | 대상 문서와 [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation). 관계없는 앱 코드는 읽지 않음 |
-| PR 작성·리뷰 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 Git·PR 절, [PR 템플릿](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/.github/pull_request_template.md), 해당 명세·계획과 검증 결과 |
+| PR 작성·리뷰 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 Git·PR 절, [PR 템플릿](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/.github/pull_request_template.md), 해당 명세·계획과 검증 결과 |
 
 ## 작업 원칙
 
@@ -33,7 +33,7 @@
 - 새 도구·추상화는 실제 필요가 있을 때 추가합니다. 빈 테스트로 CI를 통과시키지 않습니다.
 - 변경에 맞는 검사만 실행합니다. 검사가 실패하면 원인을 확인하고, 실행하지 못한 검사는 이유를 기록합니다.
 - 커밋·게시에는 관련 파일만 포함합니다. 실제 `.env`, 비밀값, 개인정보, 운영 데이터는 포함하지 않습니다.
-- 에이전트가 만드는 작업 브랜치는 `codex/` 접두사를 사용합니다.
+- 브랜치를 만들기 전에 [작성·Git 컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 브랜치 규칙을 확인하고, 사람과 같은 작업 종류 기준의 이름을 사용합니다. 도구가 이름을 자동 제안해도 저장소 규칙에 맞게 지정합니다.
 - 요청한 기능이 실제로 동작하는지와 문서의 명령이 일치하는지 확인합니다. 설정 파일의 존재만으로 실행·검증 성공을 주장하지 않습니다.
 
 ## 작업 분할과 인계

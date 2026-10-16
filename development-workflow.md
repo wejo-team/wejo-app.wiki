@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 팀 작업 흐름
@@ -77,7 +77,7 @@ PR은 **Squash merge**로 병합합니다. 작업 브랜치에서는 목적별�
 
 리더의 예외는 자기 PR에 승인 리뷰를 작성하는 권한이 아닙니다. 에이전트는 리더가 해당 PR의 병합을 요청했거나 이미 승인한 작업 범위에서만 사용하고, 실제 사람의 리뷰가 있었던 것처럼 기록하지 않습니다.
 
-PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.
+PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.
 
 ## GitHub 설정 근거
 

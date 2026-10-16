@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/docs/templates/development-plan.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/development-plan.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/449556a63e6c73c5c0ae6bf2d9bf1c71fc626f65/docs/templates/development-plan.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/development-plan.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 개발 계획 템플릿
