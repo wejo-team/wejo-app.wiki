@@ -1,9 +1,9 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/de8db607e1b260da2c6de27e9e2325a45ea2fc82/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/69ba85747ddde4a441962acc744f78d5f241d974/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
-# 기능 이름
+# 기능 명세 템플릿
 
-> 작성 양식입니다. `docs/specs/<feature>.md`에 복사하고 기능 이름과 내용을 바꿉니다.
+> 작성 양식입니다. `docs/specs/<feature>.md`에 복사하고 제목을 실제 기능 이름으로 바꾼 뒤 내용을 작성합니다.
 
 - 구현 상태: 예정
 - 명세 검토: PR 링크

@@ -12,4 +12,4 @@
 - [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)
 - [기능 명세 인덱스](https://github.com/wejo-team/wejo-app/wiki/specs-README)
 - [문서 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-README)
-- [기능 이름](https://github.com/wejo-team/wejo-app/wiki/templates-spec)
+- [기능 명세 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-spec)
