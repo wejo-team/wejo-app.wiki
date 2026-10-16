@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/a49ee620656101f92313879549f9006a544eeaaf/docs/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/README.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/README.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # WEJO 문서
@@ -10,6 +10,7 @@
 | 하려는 일 | 먼저 읽을 문서 | 추가로 읽을 때 |
 | --- | --- | --- |
 | 에이전트 작업 시작 | [에이전트 안내](https://github.com/wejo-team/wejo-app/wiki/agent-guide) | 아래 표에서 작업에 맞는 문서만 선택 |
+| 로컬 앱 실행·검사 | [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development) | 변경할 때 해당 영역의 가이드 |
 | 기능 명세 작성·검토 | [기능 명세 인덱스](https://github.com/wejo-team/wejo-app/wiki/specs-README), [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow) | 새 명세 작성 시 명세 템플릿 |
 | 구현 계획·코드 변경 | [개발 인덱스](https://github.com/wejo-team/wejo-app/wiki/development-README) | 해당 기능 명세와 변경 영역의 가이드 |
 | 문서 작성·Wiki 게시 | [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation) | 내용이 바뀌는 영역의 문서 |

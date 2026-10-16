@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/a49ee620656101f92313879549f9006a544eeaaf/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 기능 이름

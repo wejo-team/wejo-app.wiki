@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/a49ee620656101f92313879549f9006a544eeaaf/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 팀 작업 흐름
@@ -37,4 +37,6 @@
 
 문서 CI는 링크·게시 변환을, 앱 CI는 포맷·정적 검사·테스트·빌드를 확인합니다. 요구사항의 타당성과 사용자 경험은 사람의 리뷰 대상입니다. 저장소의 병합 제한은 GitHub 설정에서 별도로 관리하며, 이 문서 자체가 제한을 활성화하지 않습니다.
 
-PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/a49ee620656101f92313879549f9006a544eeaaf/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.
+`main`의 병합 기준은 `Validate docs`, `Frontend`, `Backend` 검사 성공, 최신 기본 브랜치 반영, 작성자 외 1명 이상의 승인, 리뷰 대화 해결입니다. 새 변경이 올라오면 이전 승인은 해제합니다. 초기 설정의 사용자 승인에 따른 병합을 마친 뒤 GitHub 보호 설정에도 이 기준을 적용합니다.
+
+PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.

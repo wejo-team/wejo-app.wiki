@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/a49ee620656101f92313879549f9006a544eeaaf/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/64c658c4bca81238f5f0dd9d92180da20b7cb384/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 개발 가이드
@@ -19,6 +19,7 @@
 
 | 문서 | 다루는 내용 |
 | --- | --- |
+| [local-development.md](https://github.com/wejo-team/wejo-app/wiki/development-local-development) | 처음 설치·실행하거나 검사 명령이 필요할 때 |
 | [workflow.md](https://github.com/wejo-team/wejo-app/wiki/development-workflow) | 명세·개발 계획·구현·리뷰를 진행할 때 |
 | [architecture.md](https://github.com/wejo-team/wejo-app/wiki/development-architecture) | 폴더 책임·의존 방향·실행 기반을 변경할 때 |
 | [conventions.md](https://github.com/wejo-team/wejo-app/wiki/development-conventions) | 이름·포맷·주석·브랜치·커밋·PR |
@@ -40,7 +41,7 @@
 
 서비스명, 로그인 제공자와 세션 방식, 상세 도메인·테이블, 운영 배포 플랫폼, AI 모델·제공자는 미정입니다. 초기 문서와 실행 기반을 만드는 데 이 결정을 먼저 할 필요는 없습니다. 필요한 기능을 구현하기 전에 확정하고 관련 문서를 갱신합니다.
 
-정확한 런타임·패키지 버전은 스캐폴딩 시 상호 호환성을 확인해 고정합니다. 런타임 버전 파일과 lockfile을 커밋하고, 참고 프로젝트의 버전을 그대로 복사하지 않습니다.
+현재 런타임·패키지 버전은 버전 파일과 lockfile에 고정합니다. [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development)에서 설치 명령을 확인합니다. 버전을 변경할 때 호환성을 검사하고 파일과 문서를 함께 갱신합니다.
 
 ## 변경 방법
 
