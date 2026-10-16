@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/51f33ba727a584138ea584b5396c0d08540c24cf/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 에이전트 작업 안내
@@ -7,12 +7,21 @@
 
 ## 필요한 문서만 읽기
 
-- [문서 인덱스](https://github.com/wejo-team/wejo-app/wiki/Home)에서 작업의 시작점을 선택합니다.
-- 구현할 때는 해당 기능 명세와 [개발 인덱스](https://github.com/wejo-team/wejo-app/wiki/development-README)에서 고른 관련 가이드를 읽습니다. 프론트 작업에 백엔드 가이드 전체를 읽을 필요는 없지만, API 계약을 바꾸면 양쪽을 확인합니다.
-- 문서 수정만 할 때는 대상 문서와 [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation)를 읽습니다. 관계없는 앱 코드를 전부 탐색하지 않습니다.
-- 명세·계획·리뷰를 진행할 때는 [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)을 읽습니다.
+- [문서 인덱스](https://github.com/wejo-team/wejo-app/wiki/Home)와 이 안내에서 시작해 아래 표의 해당 행만 선택합니다. 여러 영역을 바꾸면 필요한 행을 함께 적용합니다.
+- 구현에는 해당 기능 명세를 함께 읽고, 추가 기술 영역은 [개발 인덱스](https://github.com/wejo-team/wejo-app/wiki/development-README)에서 찾습니다.
 - 경로·심볼을 먼저 검색하고 필요한 파일과 절을 읽습니다. `docs/` 전체를 일괄로 출력하거나 링크를 따라 전체 문서를 수집하지 않습니다.
+- 같은 세션에서 읽은 지침은 내용이나 작업 범위가 바뀌었을 때 갱신합니다. 대화가 요약되거나 작업을 인계받으면 현재 계획과 변경 파일을 기준으로 필요한 지침을 다시 확인합니다.
 - 작업 범위가 바뀌면 새로 관련된 문서만 추가합니다. 문서에 없는 정책은 기존 구현·승인 기록을 확인하고, 중요한 미정 사항을 임의로 결정하지 않습니다.
+
+| 현재 작업 | 읽을 문서와 범위 |
+| --- | --- |
+| 새 기능·정책 명세 작성 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)의 명세 절, [명세 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-spec), 관련 기존 명세 |
+| 개발 계획·작업 분할 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)의 계획·인계 절, [개발 계획 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-development-plan), 관련 기술 가이드 |
+| 프론트 구현 | [프론트엔드](https://github.com/wejo-team/wejo-app/wiki/development-frontend), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions), [테스트·CI](https://github.com/wejo-team/wejo-app/wiki/development-testing)의 해당 절 |
+| 백엔드 구현 | [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions), [테스트·CI](https://github.com/wejo-team/wejo-app/wiki/development-testing)의 해당 절 |
+| API 요청·응답·오류 변경 | [프론트엔드](https://github.com/wejo-team/wejo-app/wiki/development-frontend)의 API 절과 [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend)의 API·schema 절, 해당 계약을 정의한 실제 코드와 관련 테스트 |
+| 문서 수정만 | 대상 문서와 [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation). 관계없는 앱 코드는 읽지 않음 |
+| PR 작성·리뷰 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 Git·PR 절, [PR 템플릿](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/.github/pull_request_template.md), 해당 명세·계획과 검증 결과 |
 
 ## 작업 원칙
 
@@ -26,6 +35,13 @@
 - 커밋·게시에는 관련 파일만 포함합니다. 실제 `.env`, 비밀값, 개인정보, 운영 데이터는 포함하지 않습니다.
 - 에이전트가 만드는 작업 브랜치는 `codex/` 접두사를 사용합니다.
 - 요청한 기능이 실제로 동작하는지와 문서의 명령이 일치하는지 확인합니다. 설정 파일의 존재만으로 실행·검증 성공을 주장하지 않습니다.
+
+## 작업 분할과 인계
+
+- 다른 에이전트에 맡길 때는 [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)의 「작업 분할과 인계」 항목을 전달합니다. 관련 지침의 경로·절을 지정하고 기술 규칙의 본문을 복제하지 않습니다.
+- 각 작업의 수정 가능 파일·심볼과 범위 밖 항목을 명확히 합니다. 같은 파일이나 아직 합의하지 않은 인터페이스를 여러 작업자가 동시에 수정하도록 나누지 않습니다.
+- 인계받은 에이전트는 맡은 작업과 관련 계약을 확인합니다. 범위를 넓히거나 중요한 계약을 바꿔야 하면 인계한 에이전트나 사람에게 알리고 계획에 반영합니다.
+- 인계한 에이전트는 변경 diff와 검증 근거를 확인해 통합합니다. 에이전트의 검토 결과는 사람의 승인 기록을 대신하지 않습니다.
 
 ## 완료 보고
 

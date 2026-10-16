@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/51f33ba727a584138ea584b5396c0d08540c24cf/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/9d7fa904febbee50ef9f39af0f9743127f1262d7/docs/templates/spec.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/spec.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 기능 명세 템플릿
@@ -27,10 +27,11 @@
 
 ## 완료 조건
 
-- [ ] 정상 흐름의 관찰 가능한 결과
-- [ ] 주요 예외 상황의 관찰 가능한 결과
+- [ ] AC-01: 정상 흐름의 관찰 가능한 결과
+- [ ] AC-02: 주요 예외 상황의 관찰 가능한 결과
 
 체크는 구현과 검증 결과를 뜻합니다. 명세 승인만으로 체크하지 않습니다.
+번호는 개발 계획·테스트·PR에서 조건을 가리킬 때 사용합니다. 조건을 추가하면 새 번호를 붙이고, 기존에 참조된 번호는 다른 조건에 재사용하지 않습니다.
 
 ## 미정 사항
 

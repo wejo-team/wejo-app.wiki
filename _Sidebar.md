@@ -12,4 +12,5 @@
 - [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)
 - [기능 명세 인덱스](https://github.com/wejo-team/wejo-app/wiki/specs-README)
 - [문서 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-README)
+- [개발 계획 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-development-plan)
 - [기능 명세 템플릿](https://github.com/wejo-team/wejo-app/wiki/templates-spec)
