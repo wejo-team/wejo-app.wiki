@@ -1,6 +1,10 @@
 [문서 홈](https://github.com/wejo-team/wejo-app/wiki/Home)
 
 - [에이전트 작업 안내](https://github.com/wejo-team/wejo-app/wiki/agent-guide)
+- [문서 협업 시작하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-README)
+- [GitHub 웹에서 문서 수정하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-editing-docs)
+- [문서 리뷰와 게시 확인하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-review-and-publish-docs)
+- [기능 명세 작성하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-writing-specs)
 - [개발 가이드](https://github.com/wejo-team/wejo-app/wiki/development-README)
 - [구조와 초기 실행 기반](https://github.com/wejo-team/wejo-app/wiki/development-architecture)
 - [백엔드·비동기 DB 규칙](https://github.com/wejo-team/wejo-app/wiki/development-backend)

@@ -1,9 +1,9 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/templates/development-plan.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/development-plan.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/templates/development-plan.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/templates/development-plan.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 개발 계획 템플릿
 
-> 작성 양식입니다. 구현 Draft PR의 계획 절 또는 연결된 Issue에 복사하고 해당 없는 항목을 정리합니다. 긴 계획만 `docs/plans/`에 문서로 보관하고 관련 인덱스와 PR에서 연결합니다. 절차는 [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)을 따릅니다.
+> 작성 양식입니다. 구현 Draft PR의 계획 절 또는 연결된 Issue에 복사하고 해당 없는 항목을 정리합니다. 긴 계획만 `docs/development-plans/`에 문서로 보관하고 관련 인덱스와 PR에서 연결합니다. 절차는 [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)을 따릅니다.
 
 ## 기준과 범위
 

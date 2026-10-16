@@ -1,9 +1,11 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/development/workflow.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/workflow.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 팀 작업 흐름
 
 새 기능과 중요한 정책 변경은 **명세 작성 → 사람 검토·확정 → 개발 계획 → 구현·검증 → 결과 리뷰** 순서로 진행합니다. 별도 SDD 도구 없이 Markdown과 GitHub PR을 사용합니다.
+
+GitHub가 처음인 팀원은 [문서 협업 시작하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-README)에서 브라우저로 작성·검토하는 방법을 확인합니다. 이 문서는 팀 공통 절차와 병합 기준을 관리합니다.
 
 ## 1. 명세 PR
 
@@ -15,7 +17,7 @@
 ## 2. 개발 계획
 
 - 병합된 명세를 기준으로 프론트·백엔드 작업, API·DB 영향, 순서, 검증 방법을 정합니다.
-- 계획은 연결된 구현 Draft PR 본문에 둡니다. 길어서 별도 문서가 필요할 때만 `docs/plans/`를 추가하고 인덱스에 연결합니다.
+- 계획은 연결된 구현 Draft PR 본문에 둡니다. 길어서 별도 문서가 필요할 때만 `docs/development-plans/`를 추가하고 인덱스에 연결합니다.
 - 필요한 설계 리뷰를 진행한 후 구현합니다. 요구사항 자체가 바뀌면 먼저 명세 변경을 다시 검토합니다.
 - 아직 코드 변경이 없어 PR을 만들 수 없다면 연결된 GitHub Issue에 계획을 작성하고, 구현 PR을 열 때 링크합니다.
 
@@ -77,7 +79,7 @@ PR은 **Squash merge**로 병합합니다. 작업 브랜치에서는 목적별�
 
 리더의 예외는 자기 PR에 승인 리뷰를 작성하는 권한이 아닙니다. 에이전트는 리더가 해당 PR의 병합을 요청했거나 이미 승인한 작업 범위에서만 사용하고, 실제 사람의 리뷰가 있었던 것처럼 기록하지 않습니다.
 
-PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.
+PR 양식은 [기본 PR 템플릿](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/.github/pull_request_template.md)을 사용합니다. 변경하지 않은 영역까지 검사를 수행하거나 해당 없는 항목을 사실처럼 체크하지 않습니다.
 
 ## GitHub 설정 근거
 

@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/README.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/README.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # WEJO 문서
@@ -11,6 +11,7 @@
 
 | 경로 | 내용 |
 | --- | --- |
+| [collaboration/](https://github.com/wejo-team/wejo-app/wiki/collaboration-README) | GitHub에서 문서 작성·PR·리뷰·게시 확인을 하는 방법 |
 | [development/](https://github.com/wejo-team/wejo-app/wiki/development-README) | 설치·실행, 기술 규칙, 개발·리뷰·검증 방법 |
 | [specs/](https://github.com/wejo-team/wejo-app/wiki/specs-README) | 팀이 검토하는 기능 동작·정책·예외·완료 조건 |
 | [templates/](https://github.com/wejo-team/wejo-app/wiki/templates-README) | 새 문서를 작성할 때 복사하는 양식 |
@@ -18,6 +19,7 @@
 
 ## 자주 찾는 문서
 
+- 기획 팀원 등 GitHub가 처음인 팀원이 참여할 때: [문서 협업 시작하기](https://github.com/wejo-team/wejo-app/wiki/collaboration-README)
 - 처음 실행할 때: [로컬 실행](https://github.com/wejo-team/wejo-app/wiki/development-local-development)
 - 명세·계획·PR을 검토할 때: [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)
 - 문서를 추가하거나 게시할 때: [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation)

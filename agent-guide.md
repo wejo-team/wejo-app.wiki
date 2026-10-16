@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/agent-guide.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/agent-guide.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 에이전트 작업 안내
@@ -21,7 +21,7 @@
 | 백엔드 구현 | [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions), [테스트·CI](https://github.com/wejo-team/wejo-app/wiki/development-testing)의 해당 절 |
 | API 요청·응답·오류 변경 | [프론트엔드](https://github.com/wejo-team/wejo-app/wiki/development-frontend)의 API 절과 [백엔드](https://github.com/wejo-team/wejo-app/wiki/development-backend)의 API·schema 절, 해당 계약을 정의한 실제 코드와 관련 테스트 |
 | 문서 수정만 | 대상 문서와 [문서 관리](https://github.com/wejo-team/wejo-app/wiki/development-documentation). 관계없는 앱 코드는 읽지 않음 |
-| PR 작성·리뷰 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 Git·PR 절, [PR 템플릿](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/.github/pull_request_template.md), 해당 명세·계획과 검증 결과 |
+| PR 작성·리뷰 | [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow), [컨벤션](https://github.com/wejo-team/wejo-app/wiki/development-conventions)의 Git·PR 절, [PR 템플릿](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/.github/pull_request_template.md), 해당 명세·계획과 검증 결과 |
 
 ## 작업 원칙
 

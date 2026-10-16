@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/development/backend.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/backend.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/development/backend.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/backend.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 백엔드·비동기 DB 규칙

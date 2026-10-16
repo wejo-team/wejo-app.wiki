@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/development/documentation.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/documentation.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/development/documentation.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/documentation.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 문서 관리와 게시
@@ -10,6 +10,13 @@
 - 새 문서를 만들면 관련 인덱스에 연결합니다. 작업에 필요한 문서만 읽을 수 있도록 한 문서에 모든 영역의 규칙을 합치지 않습니다.
 - [VitePress 문서 사이트](https://wejo-team.github.io/wejo-app/)를 기본 읽기 화면으로 사용하고, [GitHub Wiki](https://github.com/wejo-team/wejo-app/wiki)에도 같은 원본을 게시합니다. 두 게시본 모두 수정은 저장소 PR로 제안합니다. Wiki를 직접 고치면 다음 게시에서 덮어쓸 수 있습니다.
 - PR 템플릿은 변경·검증 정보를 수집하는 양식이며, 실제 작업 규칙은 [팀 작업 흐름](https://github.com/wejo-team/wejo-app/wiki/development-workflow)을 참조합니다.
+
+## 문서 이름과 책임
+
+- 폴더는 독자의 직무보다 보관하는 정보의 역할로 구분합니다. `collaboration/`은 문서 협업 방법, `specs/`는 실제 기능 명세, `templates/`는 작성 양식, `development/`는 개발 기준·기술 운영 가이드입니다.
+- 파일명은 폴더와 함께 읽었을 때 작업·대상을 알 수 있게 짓습니다. 예를 들어 `collaboration/editing-docs.md`는 문서 편집, `collaboration/review-and-publish-docs.md`는 문서 리뷰와 게시 확인을 안내합니다. 같은 폴더에서 다룰 수 있는 여러 대상 중 무엇을 뜻하는지 모호하면 대상을 이름에 포함합니다.
+- 각 폴더 인덱스에 책임과 다른 폴더와의 경계를 적습니다. 작업 방법, 실제 명세, 작성 양식, 공통 규칙은 각각의 원본으로 연결하고 규칙을 중복 정의하지 않습니다.
+- 기존 이름을 바꿀 때는 내부 링크뿐 아니라 공개된 사이트·Wiki 주소와 다른 PR의 참조도 확인합니다. 아직 게시하지 않은 새 문서는 병합 전에 이름을 정리하고, 이미 공유된 문서는 이름 개선의 이점과 이전 주소를 유지할 방법을 함께 검토합니다.
 
 ## 문서 사이트
 

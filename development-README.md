@@ -1,4 +1,4 @@
-> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/c3079a41947c5a45056c9d354791b182f12064c5/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
+> 자동 게시 문서 · [원본](https://github.com/wejo-team/wejo-app/blob/0d8a8b8d667f8e4e7dbe1c7d7cb1da8b54aa8f15/docs/development/README.md) · [수정 제안](https://github.com/wejo-team/wejo-app/edit/main/docs/development/README.md)
 > Wiki에서 직접 수정하지 말고 원본 문서의 PR로 변경해 주세요.
 
 # 개발 가이드
@@ -20,13 +20,13 @@
 | 문서 | 다루는 내용 |
 | --- | --- |
 | [local-development.md](https://github.com/wejo-team/wejo-app/wiki/development-local-development) | 처음 설치·실행하거나 검사 명령이 필요할 때 |
-| [workflow.md](https://github.com/wejo-team/wejo-app/wiki/development-workflow) | 명세·개발 계획·구현·리뷰를 진행할 때 |
+| [workflow.md](https://github.com/wejo-team/wejo-app/wiki/development-workflow) | 팀 공통 명세·개발 계획·구현·리뷰 절차와 병합 기준 |
 | [architecture.md](https://github.com/wejo-team/wejo-app/wiki/development-architecture) | 폴더 책임·의존 방향·실행 기반을 변경할 때 |
 | [conventions.md](https://github.com/wejo-team/wejo-app/wiki/development-conventions) | 이름·포맷·주석·브랜치·커밋·PR |
 | [frontend.md](https://github.com/wejo-team/wejo-app/wiki/development-frontend) | 모바일 UI, API 호출, 캐시, 폼·상태 관리 |
 | [backend.md](https://github.com/wejo-team/wejo-app/wiki/development-backend) | 비동기 DB, 트랜잭션, API·설정·마이그레이션 |
 | [testing.md](https://github.com/wejo-team/wejo-app/wiki/development-testing) | 테스트 범위, CI 단계, 완료 기준 |
-| [documentation.md](https://github.com/wejo-team/wejo-app/wiki/development-documentation) | 문서·인덱스·VitePress 사이트·Wiki 게시를 변경할 때 |
+| [documentation.md](https://github.com/wejo-team/wejo-app/wiki/development-documentation) | 문서 원본·인덱스 관리 규칙과 VitePress·Wiki 자동 게시 운영 |
 
 ## 현재 결정
 
